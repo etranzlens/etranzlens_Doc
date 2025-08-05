@@ -1,0 +1,18 @@
+- [ ] Device Type & Platform Choice
+- [ ] Presentation Layer: The User's Window
+- [ ] UI Elements (Screens, Buttons, Visuals)
+- [ ] UI Process Components (User Interactions, Navigation)
+- [ ] Business Logic Layer: The Brain of the App
+- [ ] Core Functionality and Domain Processes
+- [ ] Data Validation, Calculations, and Rules
+- [ ] Logging and Caching Mechanisms
+- [ ] Data Layer: Managing Information Flow
+- [ ] Data Access Components
+- [ ] Local Storage and Databases (Realm cross platform)
+- [ ] Server Communications and APIs
+- [ ] Payment Gatway
+- [ ] Error Handling and Exception Management
+- [ ] User Management Components
+- [ ] Monitoring & Analytics
+- [ ] Crash Reporting
+- [ ] User Behavior Analytics
